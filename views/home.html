@@ -41,6 +41,9 @@
             background-color: #007bff;
             color: white;
             cursor: pointer;
+            border: none;
+            transition: background-color 0.3s ease;
+
         }
 
         button:hover {
@@ -70,21 +73,39 @@
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
             border-radius: 8px;
         }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+        form{
+            width: 100%;
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
     </style>
 </head>
 
 
-
+<form method="post" action="/" >
 <br>
 <h1 class="text-center text-primary">
     what is your name
 </h1>
-<input class="" type="text">
-<br>
-<br>
-<button> SEND to DB </button>
-<br>
+<input class="" type="text" name="userName" placeholder="Enter your name" required>
 
+<br>
+<h1 class="text-center text-primary">
+    what is your email
+</h1>
+<input class="" type="email" name="userEmail" placeholder="Enter your email" required>
+<br>
+<button > SEND to DB </button>
+<br>
+</form>
 </body>
 
 </html>
