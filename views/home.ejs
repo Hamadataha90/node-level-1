@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <form method="post" action="/">
+    <h1 class="text-center text-primary">What is your name</h1>
+    <input type="text" name="userName" placeholder="Enter your name" required>
+
+    <h1 class="text-center text-primary">What is your email</h1>
+    <input type="email" name="userEmail" placeholder="Enter your email" required>
+
+    <button>SEND to DB</button>
+  </form>
+
+  <% if (users.length > 0) { %>
+    <div class="user-list">
+      <% users.forEach(user => { %>
+        <div class="user-card">
+          <h2 class="text-primary"><%= user.userName %></h2>
+          <p><%= user.userEmail %></p>
+        </div>
+      <% }); %>
+    </div>
+  <% } else { %>
+    <p class="text-center">No users found yet.</p>
+  <% } %>
+
+</body>
+
+</html>

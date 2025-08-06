@@ -6,10 +6,13 @@ const Schema = mongoose.Schema;
 
 
 
-// Define a schema for the userconst userSchema = new Schema({
+// Define the schema for the User model
   const userSchema = new Schema({
   userName: {
-    type: String},
+    type: String,
+    required: true,
+    unique: true
+  },
   userEmail: {
     type: String,
     required: true,
